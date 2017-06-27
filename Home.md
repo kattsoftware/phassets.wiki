@@ -1,1 +1,1 @@
-Welcome to the phassets wiki!
+See [[Getting Started]].
