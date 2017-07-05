@@ -12,14 +12,15 @@ To start using Phassets, please go through the next sections to make the library
    * No, [[I'm not using any PHP framework/integration|[Integrations]-No-framework-integration]].
    * Yes, [[I'm using CodeIgniter|[Integrations]-CodeIgniter-integration]].
    * Yes, [[I'm using Symfony|[Integrations]-Symfony-integration]].
-2. What is a _[[filter|Filters]]_ and a list of available filters
+2. [[How does Phassets work]]
+3. What is a _[[filter|Filters]]_ and a list of available filters
     * [[CSSCompact filter|CSSCompactFilter]]
     * [[JSqueeze filter|JSqueezeFilter]]
     * [[LessCompiler filter|LessCompilerFilter]]
     * [[ScssCompiler filter|ScssCompilerFilter]]
-3. What is a _[[deployer|Deployers]]_ and a list of available deployers
+4. What is a _[[deployer|Deployers]]_ and a list of available deployers
     * [[Filesystem deployer||FilesystemDeployer]]
     * [[AmazonS3 deployer|AmazonS3Deployer]]
-4. What is a _[[Logger|Logging]]_ and why you should use one
-5. What is a _[[CacheAdapter|Caching]]_ and why you should use one
-6. [[FAQ|FAQ]]
+5. What is a _[[Logger|Logging]]_ and why you should use one
+6. What is a _[[CacheAdapter|Caching]]_ and why you should use one
+7. [[FAQ|FAQ]]
